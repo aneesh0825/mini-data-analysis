@@ -1,5 +1,5 @@
 # Mini Data-Analysis: Deliverable 1
-Your name here
+Aneesh Sreedhara
 
 Total points available: 74
 
