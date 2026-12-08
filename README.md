@@ -11,5 +11,11 @@ Generative AI Statement
 
 Generative AI (through Claude) was used to help me in the following ways:
 
-- Helped resolve the could not find function "%>%" error by identifying that the tidyverse package needed to be loaded after restarting the R session.
-- Helped resolve the CRAN mirror error during Quarto rendering by disabling the package installation chunk during document execution.
+- I had an issue where R did not recognize the %>% operator. I used Claude to help me find the require packages needed to be loaded again after restarting my R session.
+- I had difficulty rendering my quarto document. Claude helped resolve the CRAN mirror error during Quarto rendering by disabling the package installation chunk during document execution.
+- Claude helped resolve package installation difficulties involving diversedata and Rtools.
+- I encountered an issue where the housing files were not loading properly in this specific qmd file. I used Claude to identify that the datasets were in a nested folder and resolved the issue by correcting the file path again.
+- I encountered an issue when pushing files to github because my local and remote branches had diverged. I used Claude to find the error and resolve it by merging the branches before pushing again.
+
+I affirm that Generative AI was not used to generate text, code, or comments for
+my assessments.

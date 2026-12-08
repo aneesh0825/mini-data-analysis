@@ -96,7 +96,6 @@ pak::pak(“diverse-data-hub/diversedata”)
     housing <- housing %>%
       mutate(SALE_PRICE = parse_number(as.character(SALE_PRICE)))
 
-    #Average sale price
     housing %>%
       summarize(mean_sale_price = mean(SALE_PRICE, na.rm = TRUE))
 
@@ -110,7 +109,6 @@ pak::pak(“diverse-data-hub/diversedata”)
 </div>
 
 ``` r
-#Number of bedrooms
 housing %>%
   count(BEDROOMS, sort = TRUE)
 ```
@@ -136,7 +134,6 @@ housing %>%
 </div>
 
 ``` r
-#Average square footage
 housing %>%
   summarize(mean_square_feet = mean(ABOVE_GROUND_SQFT, na.rm = TRUE))
 ```
@@ -164,7 +161,6 @@ feet.
 
 ``` r
 ### Explore 3 variables of data set 2 ###
-# Average album release year
 rolling %>%
   summarize(mean_release_year = mean(
     as.numeric(`Release Year`), na.rm = TRUE
@@ -177,7 +173,6 @@ rolling %>%
     1             1983.
 
 ``` r
-# Frequency of album types
 rolling %>%
   count(`Album Type`, sort = TRUE)
 ```
@@ -192,7 +187,6 @@ rolling %>%
     5 Soundtrack        3
 
 ``` r
-# Average 2020 album ranking
 rolling %>%
   summarize(mean_rank = mean(
     as.numeric(`2020 Rank`), na.rm = TRUE
@@ -379,7 +373,6 @@ Show the first 6 rows of the tidied data.
 <!-------------------------- Start your work below ---------------------------->
 
 ``` r
-# Select variables and rename columns
 housing_tidy <- housing %>%
   select(
     sale_price = SALE_PRICE,
@@ -389,7 +382,6 @@ housing_tidy <- housing %>%
     year_built = BLDG1_YEAR_BUILT
   ) %>%
 
-  # Making sure variables have the correct data types
   mutate(
     sale_price = parse_number(as.character(sale_price)),
     square_feet = as.numeric(square_feet),
@@ -398,7 +390,6 @@ housing_tidy <- housing %>%
     year_built = as.numeric(year_built)
   )
 
-# Display the dataset
 head(housing_tidy, 6)
 ```
 
@@ -425,7 +416,6 @@ Show the outputted table.
 <!-------------------------- Start your work below ---------------------------->
 
 ``` r
-# Calculations for mean, median, mode, min and max
 summary_table <- housing_tidy %>%
   summarize(
     across(
@@ -439,14 +429,12 @@ summary_table <- housing_tidy %>%
     )
   ) %>%
 
-  # Reshape into a readable table
   pivot_longer(
     cols = everything(),
     names_to = c("variable", ".value"),
     names_pattern = "(.*)_(mean|min|max)"
   )
 
-# Display the summary table
 summary_table
 ```
 
@@ -530,12 +518,12 @@ Here is an example of a specific, explicit debug:
 
 ## Generative AI Statement
 
-Generative AI (through [LIST MODELS USED, i.e. ChatGPT, CoPilot)] was used to
+Generative AI (through Claude) was used to
 help me complete  this assignment in the following ways.
 
-1. [Describe here]
+1. Helped resolve the could not find function "%>%" error by identifying that the tidyverse package needed to be loaded after restarting the R session.
 
-2. [Describe here]
+2. Helped resolve the CRAN mirror error during Quarto rendering by disabling the package installation chunk during document execution.
 
 ...
 
