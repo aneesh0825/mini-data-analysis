@@ -35,81 +35,145 @@ housing <- read_csv(here("dat", "dat", "boulder-2020-residential_sales.csv"))
 rolling <- read_csv(here("dat", "dat", "RollingStone500.csv"))
 ```
 
-    # Task 1: Choose a Data Set and Research Question
+# Task 1: Choose a Data Set and Research Question
 
-    You may use one of the datasets from class or one of the datasets from `diversedatahub`.
+You may use one of the datasets from class or one of the datasets from
+`diversedatahub`.
 
-    -  **boulder-housing**: This data set contains housing information for the Boulder, Colorado area. *[Add a second sentence here describing what the data covers — e.g., the variables included or what question it was collected to answer.]*
+- **boulder-housing**: This data set contains housing information for
+  the Boulder, Colorado area. *\[Add a second sentence here describing
+  what the data covers — e.g., the variables included or what question
+  it was collected to answer.\]*
 
-    -  **squirrel-census**: Thes[[great NYC squirrel census](https://www.thesquirrelcensus.com/),`squirrel-data.csv` -- squirrel sightings recorded around Manhattan and Brooklyn parks.
+- **squirrel-census**: Thes\[[great NYC squirrel
+  census](https://www.thesquirrelcensus.com/),`squirrel-data.csv` –
+  squirrel sightings recorded around Manhattan and Brooklyn parks.
 
-    -  **rolling stone**: A [new visual essay](https://pudding.cool/2024/03/greatest-music/) from The Pudding compares Rolling Stone’s “500 Greatest Albums of All Time” lists from 2003, 2012, and 2020. A methodology note says the project began with a spreadsheet by Chris Eckert and eventually led the authors to develop a dataset of their own. Theirs lists every album in the rankings — its name, genre, release year, 2003/2012/2020 rank, the artist’s name, birth year, gender, and more — plus each year’s voters. \[h/t Jason Kottke\]
+- **rolling stone**: A [new visual
+  essay](https://pudding.cool/2024/03/greatest-music/) from The Pudding
+  compares Rolling Stone’s “500 Greatest Albums of All Time” lists from
+  2003, 2012, and 2020. A methodology note says the project began with a
+  spreadsheet by Chris Eckert and eventually led the authors to develop
+  a dataset of their own. Theirs lists every album in the rankings — its
+  name, genre, release year, 2003/2012/2020 rank, the artist’s name,
+  birth year, gender, and more — plus each year’s voters. \[h/t Jason
+  Kottke\]
 
-    -  **coffee census**: In 2023, [British YouTuber](https://www.youtube.com/channel/UCMb0O2CdPBNi-QqPk5T3gsQ) (and former [World Barista Champion](https://www.jameshoffmann.co.uk/work#/coffee-competitions/)) James Hoffman virtually hosted the [Great American Coffee Taste Test](https://www.youtube.com/watch?v=1fN_z4-EcOU), during which thousands of people simultaneously blind-tasted the same four coffees. Hoffman has published a [video summarizing the results](https://www.youtube.com/watch?v=bMOOQfeloH0), as well as [a spreadsheet of anonymized survey responses](https://bit.ly/gacttCSV+)from 4,000+ participants. It includes tasters’ demographics, general coffee drinking habits and preferences, assessments of the four coffees, and more. \[h/t Dan Brady\] (via [data-is-plural](https://www.data-is-plural.com/archive/2023-11-15-edition/))
+- **coffee census**: In 2023, [British
+  YouTuber](https://www.youtube.com/channel/UCMb0O2CdPBNi-QqPk5T3gsQ)
+  (and former [World Barista
+  Champion](https://www.jameshoffmann.co.uk/work#/coffee-competitions/))
+  James Hoffman virtually hosted the [Great American Coffee Taste
+  Test](https://www.youtube.com/watch?v=1fN_z4-EcOU), during which
+  thousands of people simultaneously blind-tasted the same four coffees.
+  Hoffman has published a [video summarizing the
+  results](https://www.youtube.com/watch?v=bMOOQfeloH0), as well as [a
+  spreadsheet of anonymized survey
+  responses](https://bit.ly/gacttCSV+)from 4,000+ participants. It
+  includes tasters’ demographics, general coffee drinking habits and
+  preferences, assessments of the four coffees, and more. \[h/t Dan
+  Brady\] (via
+  [data-is-plural](https://www.data-is-plural.com/archive/2023-11-15-edition/))
 
-    -  **wildfire**: This data set contains information on wildfires in Canada, compiled from official government sources under the Open Government Licence – Alberta. The data was gathered to monitor, assess, and respond to wildfire risks across different regions. Wildfires have far-reaching environmental, social, and economic consequences. From an equity and inclusion perspective, analyzing wildfire data can reveal geographic and resource-based disparities in detection and containment efforts, and highlight how certain populations face greater risks due to climate change and limited infrastructure. There are 26551 rows and 35 columns.
+- **wildfire**: This data set contains information on wildfires in
+  Canada, compiled from official government sources under the Open
+  Government Licence – Alberta. The data was gathered to monitor,
+  assess, and respond to wildfire risks across different regions.
+  Wildfires have far-reaching environmental, social, and economic
+  consequences. From an equity and inclusion perspective, analyzing
+  wildfire data can reveal geographic and resource-based disparities in
+  detection and containment efforts, and highlight how certain
+  populations face greater risks due to climate change and limited
+  infrastructure. There are 26551 rows and 35 columns.
 
-    -   **genderassessment**: Collected in 2023, the data allows for comparative evaluation across countries, sectors, and ownership types (e.g., Public, Private, Government). Each record represents a company and its corresponding evaluation across 28 detailed gender related indicators, offering a comprehensive snapshot of corporate gender equity worldwide. There are 2000 rows and 29 variables
+- **genderassessment**: Collected in 2023, the data allows for
+  comparative evaluation across countries, sectors, and ownership types
+  (e.g., Public, Private, Government). Each record represents a company
+  and its corresponding evaluation across 28 detailed gender related
+  indicators, offering a comprehensive snapshot of corporate gender
+  equity worldwide. There are 2000 rows and 29 variables
 
-    -  **hcmst**: This data set is adapted from the original data set [How Couples Meet and Stay Together 2017, 2022](https://data.stanford.edu/hcmst2017). This study, led by researchers from Stanford University, surveyed 1,722 U.S. adults in 2022 to explore how relationships form and change with time and focused on dating habits and the impact of the COVID-19 pandemic on relationships.  This adapted data set focuses on variables that may affect the quality of the relationship, considering demographic characteristics of the subjects, couple dynamics, as well as COVID-19-related variables. The COVID-19 pandemic had a [significant impact](https://pmc.ncbi.nlm.nih.gov/articles/PMC10009005/) on romantic relationships in the United States. This data set enables exploration of how external factors, like the health of the subjects and changes in income, as well as personal behaviors, like conflict and intimate dynamics, relate to an individual's perception of the quality of the relationship. There are 1328 rows and 21 columns.
+- **hcmst**: This data set is adapted from the original data set [How
+  Couples Meet and Stay Together 2017,
+  2022](https://data.stanford.edu/hcmst2017). This study, led by
+  researchers from Stanford University, surveyed 1,722 U.S. adults in
+  2022 to explore how relationships form and change with time and
+  focused on dating habits and the impact of the COVID-19 pandemic on
+  relationships. This adapted data set focuses on variables that may
+  affect the quality of the relationship, considering demographic
+  characteristics of the subjects, couple dynamics, as well as
+  COVID-19-related variables. The COVID-19 pandemic had a [significant
+  impact](https://pmc.ncbi.nlm.nih.gov/articles/PMC10009005/) on
+  romantic relationships in the United States. This data set enables
+  exploration of how external factors, like the health of the subjects
+  and changes in income, as well as personal behaviors, like conflict
+  and intimate dynamics, relate to an individual’s perception of the
+  quality of the relationship. There are 1328 rows and 21 columns.
 
-    -  **womensmarchmadness**: This adapted data set contains historical records of every NCAA Division I Women’s Basketball Tournament appearance since the tournament began in 1982 up until 2018, capturing tournament results across more than four decades of collegiate women’s basketball. All data is sourced from the NCAA and contains the data behind the story [The Rise and Fall Of Women's NCAA Tournament Dynasties](https://fivethirtyeight.com/features/louisiana-tech-was-the-uconn-of-the-80s/). The rise in popularity of the NCAA Women’s March Madness, fueled by athletes like Caitlin Clark and Paige Bueckers, reflects a broader cultural shift in the recognition of women’s sports. Beyond entertainment and athletic achievement, women’s participation in sport has social and professional benefits. There are 2092 rows and 20 columns.
+- **womensmarchmadness**: This adapted data set contains historical
+  records of every NCAA Division I Women’s Basketball Tournament
+  appearance since the tournament began in 1982 up until 2018, capturing
+  tournament results across more than four decades of collegiate women’s
+  basketball. All data is sourced from the NCAA and contains the data
+  behind the story [The Rise and Fall Of Women’s NCAA Tournament
+  Dynasties](https://fivethirtyeight.com/features/louisiana-tech-was-the-uconn-of-the-80s/).
+  The rise in popularity of the NCAA Women’s March Madness, fueled by
+  athletes like Caitlin Clark and Paige Bueckers, reflects a broader
+  cultural shift in the recognition of women’s sports. Beyond
+  entertainment and athletic achievement, women’s participation in sport
+  has social and professional benefits. There are 2092 rows and 20
+  columns.
 
+*Note: We encourage you to use one of the options above, but if you have
+a data set that you’d really like to use, please check with a member of
+the teaching team to see whether the data set is of appropriate
+complexity. If approved, please add a brief description of the data
+here.*
 
+### 1.1: Choose 2 data sets **(2 points)**
 
+Out of the 5 data sets listed above, choose **2** that appeal to you
+based on their description. Write your choices below:
 
-    *Note: We encourage you to use one of the options above, but if you have a data set that you'd really like to use, please check with a member of the teaching team to see whether the data set is of appropriate complexity. If approved, please add a brief description of the data here.*
+<!-------------------------- Start your work below ---------------------------->
 
+1: Boulder Housing
 
+2: Rolling Stone
 
-    ### 1.1: Choose 2 data sets **(2 points)**
+<!----------------------------------------------------------------------------->
 
-    Out of the 5 data sets listed above, choose **2** that appeal to you based on their description. Write your choices below:
+### 1.2: Explore the Data **(12 points)**
 
+One way to narrowing down your selection is to *explore* the data sets.
+Use your knowledge of `dplyr` to summarize three variables in each of
+the data sets (for example, listing what levels of a categorical
+variable exist, or calculating the mean of a continuous variable of
+interest). Write a sentence that describes your findings for each
+variable explored. You may use multiple R code chunks if preferred.
 
-    <!-------------------------- Start your work below ---------------------------->
+<!-------------------------- Start your work below ---------------------------->
 
-    1: Boulder Housing
+#### Data Set 1
 
-    2: Rolling Stone
+``` r
+### Explore 3 variables of data set 1 ###
+housing <- housing %>%
+  mutate(SALE_PRICE = parse_number(as.character(SALE_PRICE)))
 
-
-    <!----------------------------------------------------------------------------->
-
-    ### 1.2: Explore the Data **(12 points)**
-
-    One way to narrowing down your selection is to *explore* the data sets. Use your knowledge of `dplyr` to summarize three variables in each of the data sets (for example, listing what levels of a categorical variable exist, or calculating the mean of a continuous variable of interest). Write a sentence that describes your findings for each variable explored. You may use multiple R code chunks if preferred.
-
-
-    <!-------------------------- Start your work below ---------------------------->
-
-    #### Data Set 1
-
-    ::: {.cell}
-
-    ```{.r .cell-code}
-    ### Explore 3 variables of data set 1 ###
-    housing <- housing %>%
-      mutate(SALE_PRICE = parse_number(as.character(SALE_PRICE)))
-
-    housing %>%
-      summarize(mean_sale_price = mean(SALE_PRICE, na.rm = TRUE))
-
-<div class="cell-output cell-output-stdout">
+housing %>%
+  summarize(mean_sale_price = mean(SALE_PRICE, na.rm = TRUE))
+```
 
     # A tibble: 1 × 1
       mean_sale_price
                 <dbl>
     1         652538.
 
-</div>
-
 ``` r
 housing %>%
   count(BEDROOMS, sort = TRUE)
 ```
-
-<div class="cell-output cell-output-stdout">
 
     # A tibble: 12 × 2
        BEDROOMS     n
@@ -127,23 +191,15 @@ housing %>%
     11       10     1
     12       16     1
 
-</div>
-
 ``` r
 housing %>%
   summarize(mean_square_feet = mean(ABOVE_GROUND_SQFT, na.rm = TRUE))
 ```
 
-<div class="cell-output cell-output-stdout">
-
     # A tibble: 1 × 1
       mean_square_feet
                  <dbl>
     1            1788.
-
-</div>
-
-:::
 
 Write your findings here.
 

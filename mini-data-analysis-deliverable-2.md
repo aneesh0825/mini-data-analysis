@@ -228,9 +228,14 @@ ggplot(housing_tidy, aes(x = square_feet, y = sale_price)) +
 ![](mini-data-analysis-deliverable-2_files/figure-commonmark/unnamed-chunk-4-1.png)
 
 Discussion: The scatter plot above shows a positive relationship between
-above ground square footage and residential sale price. Properties with
+above ground square footage and residential sale price. The regression
+line indicates that each additional square foot is associated with an
+estimated \$286.20 increase in sale price. However, there is
+considerable variation around the regression line, with square footage
+explaining only 29.86% of the variation in sale prices. Properties with
 more living space sell for higher prices, although there is variation.
-This graph helps me answer my primary research question.
+This means that other property characteristics also contribute to sal
+prices.
 
 **Secondary Question:**
 
@@ -262,10 +267,12 @@ ggplot(housing_common, aes(x = square_feet, y = sale_price)) +
 
 Discussion: The faceted scatter plots allow the relationship between
 square footage and sale price to be compared across different building
-designs. Comparing the slopes of the regression lines can help determine
-whether additional living space is associated with different price
-premiums. I believe further analysis is needed to determine whether
-these differences are significant.
+designs. The graph shows that multi story condos have the steepest
+regression line, with an estimated increase of 851.68 dollars per
+additional square foot, compared to 272.24 dollars for ranch style homes
+and 117.11 dollars for multi story townhouses. These differences mean
+that the price premium associated with living space varies by the
+building’s design.
 
 <!----------------------------------------------------------------------------->
 

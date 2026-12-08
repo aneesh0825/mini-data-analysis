@@ -42,7 +42,7 @@ housing <- read_csv(here("dat", "dat", "boulder-2020-residential_sales.csv"))
 rolling <- read_csv(here("dat", "dat", "RollingStone500.csv"))
 ```
 
-```
+
 # Task 1: Choose a Data Set and Research Question
 
 You may use one of the datasets from class or one of the datasets from `diversedatahub`.
