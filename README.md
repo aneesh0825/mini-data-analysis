@@ -5,6 +5,8 @@ Project Overview:
 
 This repo contains my Mini Data Analysis project, which explores residential property sales in Boulder county. The primary objective is to examine the relationship between above ground square footage, building design and residential sale prices. 
 
+To reproduce the analysis, clone this repository and open the RStudio project file. Install the required R packages (tidyverse, moderndive, and here), ensure Quarto is installed, and render MiniDataAnalysis1.qmd and mini-data-analysis-deliverable-2.qmd. The datasets are loaded using relative file paths.
+
 Repo Structure:
 - MiniDataAnalysis1.qmd
 - MiniDataAnalysis1.md
