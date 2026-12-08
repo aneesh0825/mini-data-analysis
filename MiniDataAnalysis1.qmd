@@ -17,6 +17,7 @@ Let's get ready to work on this assignment!
 - Install the [`diversedata`](https://diverse-data-hub.github.io/) package by typing the following into your **R console**:
 
 ```{r}
+#| eval: false
 install.packages(c("tidyverse", "moderndive", "here"))
 ```
 install.packages("pak")
