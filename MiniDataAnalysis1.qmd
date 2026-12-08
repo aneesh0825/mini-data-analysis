@@ -37,20 +37,12 @@ library(tidyverse)
 library(moderndive)
 library(here)
 
-housing <- read_csv(
-  here("dat", "dat", "boulder-2020-residential_sales.csv")
-)
+housing <- read_csv(here("dat", "dat", "boulder-2020-residential_sales.csv"))
 
-rolling <- read_csv(
-  here("dat", "dat", "RollingStone500.csv")
-)
+rolling <- read_csv(here("dat", "dat", "RollingStone500.csv"))
 ```
 
-rolling <- read_csv(
-  here("dat", "dat", "RollingStone500.csv")
-  )
 ```
-
 # Task 1: Choose a Data Set and Research Question
 
 You may use one of the datasets from class or one of the datasets from `diversedatahub`.
@@ -208,7 +200,16 @@ Your task is to create a table that calculates the proportion of missing values 
 
 ```{r}
 ### Explore missingness here ###
+missing_table <- housing %>%
+  summarize(across(everything(), ~ mean(is.na(.)))) %>%
+  pivot_longer(
+    cols = everything(),
+    names_to = "variable",
+    values_to = "missing_proportion"
+  ) %>%
+  arrange(desc(missing_proportion))
 
+print(missing_table, n = Inf)
 ```
 
 
@@ -232,7 +233,7 @@ If missingness is not an issue, describe why.
 
 <!-------------------------- Start your work below ---------------------------->
 
-
+I do not believe that missingness is an issue for my analysis because all three variables that I am interested in which are sale price, above ground sqft, and building1 design have a 0% missing values. Therefore, I can proceed with my original reserach questions without addressing any missing data or removing observations due to missingness. 
 
 
 <!----------------------------------------------------------------------------->
@@ -258,7 +259,27 @@ Show the first 6 rows of the tidied data.
 
 <!-------------------------- Start your work below ---------------------------->
 ```{r}
+# Select variables and rename columns
+housing_tidy <- housing %>%
+  select(
+    sale_price = SALE_PRICE,
+    square_feet = ABOVE_GROUND_SQFT,
+    building_design = BLDG1_DESIGN,
+    bedrooms = BEDROOMS,
+    year_built = BLDG1_YEAR_BUILT
+  ) %>%
 
+  # Making sure variables have the correct data types
+  mutate(
+    sale_price = parse_number(as.character(sale_price)),
+    square_feet = as.numeric(square_feet),
+    building_design = as.factor(building_design),
+    bedrooms = as.numeric(bedrooms),
+    year_built = as.numeric(year_built)
+  )
+
+# Display the dataset
+head(housing_tidy, 6)
 
 
 
@@ -276,7 +297,29 @@ Show the outputted table.
 <!-------------------------- Start your work below ---------------------------->
 ```{r}
 
+# Calculations for mean, median, mode, min and max
+summary_table <- housing_tidy %>%
+  summarize(
+    across(
+      where(is.numeric),
+      list(
+        mean = ~ mean(.x, na.rm = TRUE),
+        min = ~ min(.x, na.rm = TRUE),
+        max = ~ max(.x, na.rm = TRUE)
+      ),
+      .names = "{.col}_{.fn}"
+    )
+  ) %>%
 
+  # Reshape into a readable table
+  pivot_longer(
+    cols = everything(),
+    names_to = c("variable", ".value"),
+    names_pattern = "(.*)_(mean|min|max)"
+  )
+
+# Display the summary table
+summary_table
 
 
 ```
